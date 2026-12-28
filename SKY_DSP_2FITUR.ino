@@ -34,9 +34,10 @@ public:
       cfg.spi_3wire   = true;
       cfg.use_lock    = true;
       cfg.dma_channel = SPI_DMA_CH_AUTO;
-      cfg.spi_sclk    = 10;
-      cfg.spi_mosi    = 11;
-      cfg.spi_mosi    = -1;
+      cfg.pin_sclk    = 10;
+      cfg.pin_mosi    = 11;
+      cfg.pin_miso    = -1;
+      cfg.pin_dc      = -1;
       _bus_instance.config(cfg);
       _panel_instance.setBus(&_bus_instance);
     }
