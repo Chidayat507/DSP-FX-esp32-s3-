@@ -36,7 +36,7 @@ public:
       cfg.dma_channel = SPI_DMA_CH_AUTO;
       cfg.spi_sclk    = 10;
       cfg.spi_mosi    = 11;
-      cfg.spi_miso    = -1;
+      cfg.spi_mosi    = -1;
       _bus_instance.config(cfg);
       _panel_instance.setBus(&_bus_instance);
     }
