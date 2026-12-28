@@ -31,8 +31,6 @@ public:
       cfg.mosi_io_num = 11;
       cfg.miso_io_num = -1;
       cfg.sclk_io_num = 10;
-      cfg.quadwp_io_num = -1;
-      cfg.quadhd_io_num = -1;
       _bus_instance.config(cfg);
       _panel_instance.setBus(&_bus_instance);
     }
